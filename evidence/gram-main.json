@@ -1,0 +1,15 @@
+{
+  "method": "Gram trace power",
+  "precision_bits": 160,
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "positive_zeros": 100,
+  "matrix_dimension": 200,
+  "trace_exponent": 512,
+  "B_S": "[0.4247865064501389555543 +/- 4.58e-23]",
+  "weight_sum": "[0.3909272802485629259257 +/- 4.94e-23]",
+  "spectral_upper_expression": "[0.7102023508336252763717 +/- 1.86e-24]",
+  "head_upper_expression": "[0.2776374734375248361538 +/- 1.09e-23]",
+  "global_upper_expression": "[0.7127509669873858805994 +/- 4.34e-23]",
+  "threshold_0.712751": "PASS"
+}

@@ -1,0 +1,17 @@
+{
+  "method": "Hardy-Z sign change on disjoint rational brackets",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "precision_bits": 192,
+  "grid_denominator": 10000000000,
+  "bracket_grid_steps": 3,
+  "T": 20000,
+  "N_T": 22491,
+  "disjoint_sign_changes_including_next": 22492,
+  "matched_exact_grid_indices": 22492,
+  "lower_grid_indices_sha256_including_next": "4c34dc77993cf26ca8efd2f53699d9afa85226af193c3566afcca5ec023db67f",
+  "positive_unordered_off_diagonal_pairs": 143273,
+  "P_T_independent": "[0.10097214300 +/- 9.27e-12]",
+  "total_upper_expression": "[0.4419678301 +/- 5.77e-11]",
+  "threshold_0.441968": "PASS"
+}

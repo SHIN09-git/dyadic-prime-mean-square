@@ -1,0 +1,85 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "checker": "lean4checker (v4.24.0), recheck each project module with imported environments",
+  "results": [
+    {
+      "module": "Dyadic.Exact",
+      "seconds": 11.3,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Pruning",
+      "seconds": 11.3,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Constants",
+      "seconds": 14.5,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Head",
+      "seconds": 14.9,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Window",
+      "seconds": 14.5,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Tail",
+      "seconds": 14.3,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Rows",
+      "seconds": 14.6,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Transfer",
+      "seconds": 15.2,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Analytic",
+      "seconds": 15.3,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.WindowL1",
+      "seconds": 15.2,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Counting",
+      "seconds": 15.2,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic.Fourier",
+      "seconds": 15.5,
+      "exit": 0,
+      "output": ""
+    },
+    {
+      "module": "Dyadic",
+      "seconds": 51.8,
+      "exit": 0,
+      "output": ""
+    }
+  ]
+}

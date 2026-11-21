@@ -1,0 +1,24 @@
+{
+  "method": "sinc-squared window",
+  "python_flint": "0.9.0",
+  "flint": "3.6.0",
+  "precision_bits": 160,
+  "T": 20000,
+  "N_T": 22491,
+  "last_included_ordinate": "[19999.27562107845389379 +/- 2.67e-18]",
+  "first_excluded_ordinate": "[20000.12816533574278572 +/- 4.14e-19]",
+  "positive_unordered_off_diagonal_pairs": 143273,
+  "endpoint_ratios": [
+    "[4.0313401252121598222 +/- 4.50e-21]",
+    "[4.0432102533920363833 +/- 2.06e-20]"
+  ],
+  "multiplier": "[4.2411500823462208719 +/- 2.46e-20]",
+  "P_diagonal": "[0.04604713220169999936619 +/- 4.38e-24]",
+  "P_T_direct": "[0.1009721429982053450824 +/- 4.53e-23]",
+  "P_T_rolling": "[0.1009721429982053450824 +/- 4.53e-23]",
+  "tail_majorant": "[0.003237286400127733538068 +/- 1.58e-25]",
+  "finite_contribution": "[0.4282380125915129885382 +/- 1.84e-23]",
+  "tail_contribution_upper_expression": "[0.01372981748248003802557 +/- 3.69e-24]",
+  "total_upper_expression": "[0.4419678300739930265638 +/- 4.47e-23]",
+  "threshold_0.441968": "PASS"
+}

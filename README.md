@@ -1,2 +1,46 @@
-# dyadic-prime-mean-square
-A dyadic mean-square bound in the prime number theorem, with Lean 4 certificates and reproducible interval computations.
+# A band-limited upper bound for the dyadic mean square in the prime number theorem
+
+[中文论文 (PDF)](dyadic-mean-square-zh.pdf) · [English paper (PDF)](dyadic-mean-square-english.pdf) · [Lean theorem](formal/Dyadic.lean) · [Verification guide](formal/README.md)
+
+Let $\psi(x)=\sum_{p^k\le x}\log p$ denote the Chebyshev function, where $p$ runs over primes and $k\ge 1$. The paper uses the Riemann theorem to prove the upper bound
+
+$$
+\limsup_{X\to\infty}\frac{1}{X^2}\int_X^{2X}\bigl(\psi(x)-x\bigr)^2\,dx < 0.441968.
+$$
+
+A translated squared sinc window restricts the finite calculation to pairs of zeta zeros with ordinates less than six units apart. Interval arithmetic covers the first 22,491 positive ordinates. An explicit counting estimate controls the tail, including pairs on opposite sides of the cutoff at height 20,000.
+
+中文稿与英文稿给出同一条上界。论文先用带限函数控制均方积分，再对低处零点作区间计算，最后估计高处零点的贡献。下表列出纸面推导、机器证明和数值复算的入口。
+
+| Material | Where to find it |
+| --- | --- |
+| 中英文论文与可编辑的 Typst 源码 | [中文稿](dyadic-mean-square-zh.pdf) · [English manuscript](dyadic-mean-square-english.pdf) · [中文源码](chinese/paper.typ) · [English source](english/paper.typ) |
+| Lean theorem and hypotheses | [Public theorem](formal/Dyadic.lean) · [Build and verification guide](formal/README.md) · [Printed declarations and axioms](evidence/lean-axioms.txt) |
+| Numerical replication | [FLINT scripts and zero data](replication/) · [Computed bounds and audit records](evidence/) |
+
+## What Lean verifies
+
+`Dyadic.paper_bound` derives the displayed inequality from a proof of the Riemann theorem and four explicit inputs. These supply the integrated explicit formula, the Fourier transform of the squared sinc, identification of the actual zeros with the certified brackets, and the zero-count and tail estimates. The project checks the finite integer certificate, the window and tail inequalities, and their combination into the final bound. The paper and the interval computations supply the mathematical arguments and numerical evidence for the inputs.
+
+本项目固定使用 Lean 4.24.0。黎曼定理的外部证明使用另一工具链，当前入口显式接收该定理和上述四项输入。每项输入的 Lean 类型和对应论文章节见[形式化说明](formal/README.md)。
+
+## Build and reproduce
+
+From a checkout with Lean managed by elan, run the following commands. The first command inside `formal/` fetches the compiled mathlib cache for the pinned dependencies.
+
+```sh
+cd formal
+lake exe cache get
+lake build
+lake env lean Audit.lean
+```
+
+From the repository root, install the pinned Python dependency in a virtual environment and run the bracket audit against the supplied zero data. The window calculation can also be regenerated independently.
+
+```sh
+python -m pip install -r replication/requirements.txt
+python replication/audit_brackets.py replication/zeros-20000.tsv --bits 192
+python replication/verify_window.py --height 20000 --bits 160
+```
+
+[Published bracket audit](evidence/audit_review_192.json) · [Published window calculation](evidence/window_review_160.json) · [SHA-256 file checksums](SHA256SUMS)

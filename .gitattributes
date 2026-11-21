@@ -1,0 +1,3 @@
+# Preserve the distributed data, certificates, and audit records byte for byte.
+* -text
+*.pdf binary

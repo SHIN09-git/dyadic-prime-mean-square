@@ -1,0 +1,18 @@
+{
+  "lean": "Lean (version 4.24.0, x86_64-w64-windows-gnu, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)",
+  "mathlib": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7",
+  "method": "A clean extraction with an empty project build directory and the pinned dependency cache rebuilt every local module. Compared the resulting axiom report and regenerated integer data with the distributed originals.",
+  "lake_build": 0,
+  "expanded_modules": 30,
+  "audit_exit": 0,
+  "axiom_report_identical": true,
+  "certificate_regeneration_identical": true,
+  "certificate": {
+    "rows": 22491,
+    "pairs": 143273,
+    "mass": "60583285803317646784955235382423270618469768",
+    "denominator": "600000000000000000000000000000000000000000000",
+    "source_sha256": "33be171305b7d3237d68eecd3efb0aa34d967a1db78871e0a400549db4fe7a13"
+  },
+  "positive_bernstein_coefficients": 7
+}

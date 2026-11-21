@@ -1,0 +1,63 @@
+Dyadic.paper_bound : ∀ (v : ℕ → ℝ) (g : Dyadic.Cell → ℝ) (N : ℝ → ℝ),
+  RiemannHypothesis →
+    Dyadic.ExplicitInput v →
+      Dyadic.ScalarFourier →
+        Dyadic.Brackets v g → Dyadic.CountData v N → Filter.limsup Dyadic.meanSquare Filter.atTop < 441968 / 1000000
+def Dyadic.ExplicitInput : (ℕ → ℝ) → Prop :=
+fun v =>
+  RiemannHypothesis →
+    ∀ (ε : ℝ),
+      0 < ε →
+        ∀ᶠ (X : ℝ) in Filter.atTop,
+          ∃ n,
+            Dyadic.Cut ≤ n ∧
+              Dyadic.meanSquare X ≤ (∫ (u : ℝ) in 0..Real.log 2, Real.exp (2 * u) * Dyadic.energy v X n u) + ε
+structure Dyadic.ScalarFourier : Prop
+number of parameters: 0
+fields:
+  Dyadic.ScalarFourier.value : ∀ (s p : ℝ),
+      ∫ (t : ℝ), Dyadic.carrier s p t = Dyadic.multiplier * Dyadic.triangle s 0 * Real.cos (19 / 30 * s + p)
+constructor:
+  Dyadic.ScalarFourier.mk
+    (value :
+      ∀ (s p : ℝ),
+        ∫ (t : ℝ), Dyadic.carrier s p t = Dyadic.multiplier * Dyadic.triangle s 0 * Real.cos (19 / 30 * s + p)) :
+    Dyadic.ScalarFourier
+structure Dyadic.Brackets (v : ℕ → ℝ) (g : Dyadic.Cell → ℝ) : Prop
+number of parameters: 2
+fields:
+  Dyadic.Brackets.inside : ∀ z ∈ Dyadic.Certificate.rows, Dyadic.Encloses g z
+  Dyadic.Brackets.inOrder : List.map g Dyadic.Certificate.rows = List.map v (List.range Dyadic.Cut)
+constructor:
+  Dyadic.Brackets.mk {v : ℕ → ℝ} {g : Dyadic.Cell → ℝ} (inside : ∀ z ∈ Dyadic.Certificate.rows, Dyadic.Encloses g z)
+    (inOrder : List.map g Dyadic.Certificate.rows = List.map v (List.range Dyadic.Cut)) : Dyadic.Brackets v g
+structure Dyadic.CountData (v : ℕ → ℝ) (N : ℝ → ℝ) : Prop
+number of parameters: 2
+fields:
+  Dyadic.CountData.sorted : Monotone v
+  Dyadic.CountData.high : ∀ (k : ℕ), Dyadic.Cut ≤ k → 20000 < v k
+  Dyadic.CountData.count : ∀ (k : ℕ),
+      Dyadic.Cut ≤ k → ∀ r ∈ Set.Icc 0 6, Dyadic.countLayer v k r ≤ N (v k) - N (v k - r)
+  Dyadic.CountData.error : ∀ (x : ℝ), 2 * Real.pi ≤ x → |N x - Dyadic.countingMain x| ≤ 7 / 25 * Real.log x
+  Dyadic.CountData.logMoment : ∀ (n : ℕ),
+      Dyadic.Cut ≤ n → ∑ k ∈ Finset.Ico Dyadic.Cut n, Real.log (v k / (2 * Real.pi)) / v k ^ 2 ≤ Dyadic.A₁
+  Dyadic.CountData.plainMoment : ∀ (n : ℕ), Dyadic.Cut ≤ n → ∑ k ∈ Finset.Ico Dyadic.Cut n, 1 / v k ^ 2 ≤ Dyadic.A₀
+constructor:
+  Dyadic.CountData.mk {v : ℕ → ℝ} {N : ℝ → ℝ} (sorted : Monotone v) (high : ∀ (k : ℕ), Dyadic.Cut ≤ k → 20000 < v k)
+    (count : ∀ (k : ℕ), Dyadic.Cut ≤ k → ∀ r ∈ Set.Icc 0 6, Dyadic.countLayer v k r ≤ N (v k) - N (v k - r))
+    (error : ∀ (x : ℝ), 2 * Real.pi ≤ x → |N x - Dyadic.countingMain x| ≤ 7 / 25 * Real.log x)
+    (logMoment :
+      ∀ (n : ℕ), Dyadic.Cut ≤ n → ∑ k ∈ Finset.Ico Dyadic.Cut n, Real.log (v k / (2 * Real.pi)) / v k ^ 2 ≤ Dyadic.A₁)
+    (plainMoment : ∀ (n : ℕ), Dyadic.Cut ≤ n → ∑ k ∈ Finset.Ico Dyadic.Cut n, 1 / v k ^ 2 ≤ Dyadic.A₀) :
+    Dyadic.CountData v N
+'Dyadic.Certificate.checked' depends on axioms: [propext, Quot.sound]
+'Dyadic.Certificate.decimalHead' does not depend on any axioms
+'Dyadic.scan_sound' depends on axioms: [propext, Quot.sound]
+'Dyadic.certified_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.window_majorizes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.carrier_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.fourier_of_scalar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.makeTailInputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.tail_numeric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.eventual_of_inputs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Dyadic.paper_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,71 @@
+[
+  {
+    "method": "sinc-squared window",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 112,
+    "T": 1000,
+    "N_T": 649,
+    "last_included_ordinate": "[999.7915715574129404632 +/- 3.69e-20]",
+    "first_excluded_ordinate": "[1001.349482637782737122 +/- 1.04e-19]",
+    "positive_unordered_off_diagonal_pairs": 2330,
+    "endpoint_ratios": [
+      "[4.0313401252121598222 +/- 4.50e-21]",
+      "[4.0432102533920363833 +/- 2.06e-20]"
+    ],
+    "multiplier": "[4.2411500823462208719 +/- 2.46e-20]",
+    "P_diagonal": "[0.04426008311686310538500 +/- 3.03e-24]",
+    "P_T_direct": "[0.09062251962398336543240 +/- 1.41e-24]",
+    "P_T_rolling": "[0.09062251962398336543240 +/- 1.41e-24]",
+    "tail_majorant": "[0.03166945180486819551260 +/- 2.69e-24]",
+    "finite_contribution": "[0.3843437065656790672305 +/- 2.99e-23]",
+    "tail_contribution_upper_expression": "[0.1343148981300764206147 +/- 1.31e-24]",
+    "total_upper_expression": "[0.5186586046957554878452 +/- 3.12e-23]"
+  },
+  {
+    "method": "sinc-squared window",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 112,
+    "T": 5000,
+    "N_T": 4520,
+    "last_included_ordinate": "[4999.329681372973090286 +/- 4.08e-19]",
+    "first_excluded_ordinate": "[5000.234316931327815846 +/- 4.75e-20]",
+    "positive_unordered_off_diagonal_pairs": 22917,
+    "endpoint_ratios": [
+      "[4.0313401252121598222 +/- 4.50e-21]",
+      "[4.0432102533920363833 +/- 2.06e-20]"
+    ],
+    "multiplier": "[4.2411500823462208719 +/- 2.46e-20]",
+    "P_diagonal": "[0.04570251098264473700372 +/- 3.25e-24]",
+    "P_T_direct": "[0.09857205714720829978016 +/- 1.27e-24]",
+    "P_T_rolling": "[0.09857205714720829978016 +/- 1.27e-24]",
+    "tail_majorant": "[0.009584999954743904779465 +/- 6.54e-26]",
+    "finite_contribution": "[0.4180588882869188702566 +/- 5.67e-24]",
+    "tail_contribution_upper_expression": "[0.04065142334735063508616 +/- 3.17e-24]",
+    "total_upper_expression": "[0.4587103116342695053428 +/- 3.76e-23]"
+  },
+  {
+    "method": "sinc-squared window",
+    "python_flint": "0.9.0",
+    "flint": "3.6.0",
+    "precision_bits": 112,
+    "T": 10000,
+    "N_T": 10142,
+    "last_included_ordinate": "[9998.850397089674049058 +/- 3.69e-19]",
+    "first_excluded_ordinate": "[10000.06534541453531475 +/- 2.29e-19]",
+    "positive_unordered_off_diagonal_pairs": 58016,
+    "endpoint_ratios": [
+      "[4.0313401252121598222 +/- 4.50e-21]",
+      "[4.0432102533920363833 +/- 2.06e-20]"
+    ],
+    "multiplier": "[4.2411500823462208719 +/- 2.46e-20]",
+    "P_diagonal": "[0.04592489484082277163836 +/- 5.46e-25]",
+    "P_T_direct": "[0.1000690400116913012172 +/- 2.90e-23]",
+    "P_T_rolling": "[0.1000690400116913012172 +/- 2.90e-23]",
+    "tail_majorant": "[0.005601317983533132163412 +/- 4.64e-25]",
+    "finite_contribution": "[0.4244078172858918334014 +/- 6.01e-24]",
+    "tail_contribution_upper_expression": "[0.02375603022710891132076 +/- 4.72e-24]",
+    "total_upper_expression": "[0.4481638475130007447221 +/- 4.93e-23]"
+  }
+]
