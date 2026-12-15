@@ -1,0 +1,17 @@
+{
+  "upstream_grid_hash_checked": "4c34dc77993cf26ca8efd2f53699d9afa85226af193c3566afcca5ec023db67f",
+  "positive_zeros": 22491,
+  "degree": 90,
+  "global_window_subintervals": 10661,
+  "local_window_subintervals": 425,
+  "band_width": 117,
+  "minimum_integer_pivot": 65681256590,
+  "pivot_scale": 1000000000000,
+  "upper_bounds_rounded_up": {
+    "finite": "0.390993749744",
+    "tail_including_mixed_pairs": "0.007445066575",
+    "corrected_mean": "0.398438816318",
+    "sum_of_squared_amplitudes": "0.046192174632",
+    "true_mean_for_X_ge_524288": "0.399358994597"
+  }
+}
