@@ -1,0 +1,15 @@
+{
+  "finite_loss_quotas": 442,
+  "max_finite_row_ratio_upper_with_quotas": "0.880983301431",
+  "worst_finite_row_with_quotas": 6,
+  "positive_labels": 22486,
+  "last_finite_packet": 689,
+  "finite_output_rows": 500,
+  "max_finite_row_ratio_upper": "0.796358468411",
+  "worst_finite_row": 0,
+  "margin_times_29n_from_500": "> 0.31",
+  "margin_with_quotas_times_29n_from_500": "> 0.108",
+  "spacing": 29,
+  "scaled_half_width": "2*pi/3",
+  "log_length": "4*pi/87"
+}
