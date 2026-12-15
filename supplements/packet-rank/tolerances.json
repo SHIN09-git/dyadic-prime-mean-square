@@ -1,0 +1,10 @@
+{
+  "note": "tolerance only; no rational ranks inferred",
+  "finite_rows": 500,
+  "positive_labels_below_packet_500": 16163,
+  "total_permitted_uncontrolled_labels_below_packet_500": 1808,
+  "finite_twice_lost_mass_over_capacity_up": "0.326336639968",
+  "peak_finite_row": 2,
+  "large_row_packet_error_ratio_up": "0.898858981596",
+  "large_row_twice_lost_mass_ratio_up": "0.085635556404"
+}
