@@ -1,0 +1,8 @@
+{
+  "range": [
+    1,
+    524288
+  ],
+  "half_unit_cells": 1048574,
+  "strict_lower_bound": "1/250"
+}
