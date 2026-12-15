@@ -1,0 +1,12 @@
+{
+  "packet_spacing": 30,
+  "plateau_radius_scaled": "3/4",
+  "certified_log_interval_length": "1/20",
+  "positive_zeros_in_finite_packets": 22485,
+  "last_finite_packet": 666,
+  "nonnegative_output_rows_checked": 500,
+  "kernel_l1_bound_rounded_up": "1.598285714286",
+  "peak_finite_envelope_ratio_rounded_up": "0.520625004784",
+  "peak_row": 5,
+  "all_rows_from_500_strict_ratio_bound": "0.94"
+}
