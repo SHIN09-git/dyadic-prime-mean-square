@@ -1,5 +1,13 @@
 # A band-limited upper bound for the dyadic mean square in the prime number theorem
 
+> **数论系列 / Number theory series**
+>
+> - **二进区间均方 / Dyadic mean square**（本仓 / this repository）：素数定理误差在倍增区间的均方上界。 A dyadic mean-square bound for the prime-counting error. [中文](https://github.com/SHIN09-git/dyadic-prime-mean-square/blob/1cea164bd25696723c376c48aaa677fbea7ea188/dyadic-mean-square-zh.pdf) · [English](https://github.com/SHIN09-git/dyadic-prime-mean-square/blob/1cea164bd25696723c376c48aaa677fbea7ea188/dyadic-mean-square-english.pdf) · [Lean 范围 / scope](https://github.com/SHIN09-git/dyadic-prime-mean-square/blob/1cea164bd25696723c376c48aaa677fbea7ea188/formal/README.md)
+> - **短区间符号相关 / Short-interval sign correlations**：素数短区间计数的符号相关及首次反转。 Short-interval joint excesses and their first reversal. [中文](https://github.com/SHIN09-git/prime-sign-correlations/blob/eebd079db5731deb24be8a3f885865e6b9b33a62/paper-chinese.pdf) · [English](https://github.com/SHIN09-git/prime-sign-correlations/blob/eebd079db5731deb24be8a3f885865e6b9b33a62/paper-english.pdf) · [Lean 范围 / scope](https://github.com/SHIN09-git/prime-sign-correlations/blob/eebd079db5731deb24be8a3f885865e6b9b33a62/formal/README.md)
+> - **高阶矩振荡 / Higher-moment oscillation**：归一化高阶矩的子序列极限与振荡。 Subsequential limits and oscillation of normalized higher moments. [中文](https://github.com/SHIN09-git/prime-error-moment-oscillation/blob/20e81e38eb15677fa2d84aa9d8a0e0a3df7c1a80/paper-chinese.pdf) · [English](https://github.com/SHIN09-git/prime-error-moment-oscillation/blob/20e81e38eb15677fa2d84aa9d8a0e0a3df7c1a80/paper-english.pdf) · [Lean 范围 / scope](https://github.com/SHIN09-git/prime-error-moment-oscillation/blob/20e81e38eb15677fa2d84aa9d8a0e0a3df7c1a80/formal/README.md)
+>
+> The papers are related, not interchangeable: consult each pinned verification guide for hypotheses and what Lean checks. 各篇的假设与形式化范围不同，以各自的固定说明为准。
+
 [中文论文 (PDF)](dyadic-mean-square-zh.pdf) · [English paper (PDF)](dyadic-mean-square-english.pdf) · [Lean theorem](formal/Dyadic.lean) · [Verification guide](formal/README.md)
 
 Let $\psi(x)=\sum_{p^k\le x}\log p$ denote the Chebyshev function, where $p$ runs over primes and $k\ge 1$. The paper uses the Riemann theorem to prove the upper bound
