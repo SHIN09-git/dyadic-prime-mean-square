@@ -52,3 +52,9 @@ python replication/verify_window.py --height 20000 --bits 160
 ```
 
 [Published bracket audit](evidence/audit_review_192.json) · [Published window calculation](evidence/window_review_160.json) · [SHA-256 file checksums](SHA256SUMS)
+
+## 授权 / License
+
+本项目有权许可的原创研究材料采用 [MITNC-1.1](LICENSE)。[授权说明](LICENSING.md)列出了适用版本和例外。
+
+See [license scope, exceptions and covered snapshots](LICENSING.md).
